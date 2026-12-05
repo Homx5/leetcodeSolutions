@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 3 | 0 | 6 |
+| 3 | 4 | 0 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,6 +17,7 @@ My solutions to LeetCode problems.
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [Python](Easy/0169-majority-element/solution.py) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [Python](Medium/0189-rotate-array/solution.py) |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [Python](Easy/0387-first-unique-character-in-a-string/solution.py) |
+| 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python](Medium/0443-string-compression/solution.py) |
 | 0451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting | [Python](Medium/0451-sort-characters-by-frequency/solution.py) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
 <!-- problems:end -->
