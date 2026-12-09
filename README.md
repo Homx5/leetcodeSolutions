@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 4 | 0 | 9 |
+| 6 | 4 | 0 | 10 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,5 +21,6 @@ My solutions to LeetCode problems.
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table, String, Queue, Counting | [Python](Easy/0387-first-unique-character-in-a-string/solution.py) |
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python](Medium/0443-string-compression/solution.py) |
 | 0451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting | [Python](Medium/0451-sort-characters-by-frequency/solution.py) |
+| 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting | [Python](Easy/0977-squares-of-a-sorted-array/solution.py) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
 <!-- problems:end -->
