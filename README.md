@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 4 | 0 | 11 |
+| 8 | 4 | 0 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,4 +24,5 @@ My solutions to LeetCode problems.
 | 0643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Array, Sliding Window | [Python](Easy/0643-maximum-average-subarray-i/solution.py) |
 | 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Array, Two Pointers, Sorting | [Python](Easy/0977-squares-of-a-sorted-array/solution.py) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [Python](Easy/3884-first-matching-character-from-both-ends/solution.py) |
 <!-- problems:end -->
